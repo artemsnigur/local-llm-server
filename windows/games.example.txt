@@ -1,0 +1,3 @@
+# Copy to games.txt. One process name per line, without .exe. While one of them runs, the model is not loaded.
+Minecraft.Windows
+RobloxPlayerBeta

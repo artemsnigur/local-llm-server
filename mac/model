@@ -1,0 +1,20 @@
+#!/bin/zsh
+# Which model the PC serves: model [status] | model qwen | model mistral
+#   qwen    fast, 256K context, reads pictures: everyday work
+#   mistral slower, 128K context, text only: hard code
+source "${LLM_CONFIG:-$HOME/.config/llm-server.sh}" || exit 1
+S=(ssh -o ConnectTimeout=10 "$LLM_SSH"); D="$LLM_DIR"
+serving() { local m; m=$(curl -s -m 4 "$LLM_URL/v1/models") || return; case "$m" in *nemochonk*) echo mistral;; *'"id"'*) echo qwen;; esac; }
+case "${1:-status}" in
+  qwen|mistral)
+    M=$($S "Set-Content $D\\model.txt $1; Set-Content $D\\state\\restart.flag 1; Get-Content $D\\mode.txt" | tr -d '\r ')
+    [ -n "$M" ] || { echo "the PC does not answer"; exit 1; }
+    [ "$M" = off ] && { echo "chosen: $1. The server is off, start it with: llm on"; exit 0; }
+    printf "loading $1"
+    for i in {1..${LLM_TRIES:-60}}; do sleep ${LLM_WAIT:-5}; [ "$(serving)" = "$1" ] && { echo " ready"; exit 0; }; printf .; done
+    echo; echo "not loaded yet. If someone uses the PC, it loads when the PC is free. See: llm status"; exit 1;;
+  status) W=$($S "Get-Content $D\\model.txt; Get-Content $D\\mode.txt" | tr -d '\r' | paste -sd' ' -)
+    [ -n "$W" ] || { echo "the PC does not answer"; exit 1; }
+    R=$(serving); echo "chosen: ${W% *}, mode: ${W#* }, running now: ${R:-nothing}";;
+  *) echo "usage: model [status] | model qwen | model mistral"; exit 2;;
+esac

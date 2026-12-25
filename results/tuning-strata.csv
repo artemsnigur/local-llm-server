@@ -1,0 +1,19 @@
+name,pack,launcher,engine,drafting,vision,note,tok_per_s,english,russian,code,ukrainian,long_prompt,draft_accept,expert_slots,gpu_max_c,gpu_avg_w
+P1_84_base,Balanced-v3,0.1.85,0.1.84,mtp,gpu,,67.3,64.5,62.0,66.0,76.9,69.0,0.662,468,55,87
+R6_84_base,Balanced-v3,0.1.85,0.1.84,mtp,gpu,repeat,67.0,64.5,61.7,65.5,77.7,67.9,0.654,468,56,88
+P2_84_viscpu,Balanced-v3,0.1.85,0.1.84,mtp,cpu,this launcher ignores vision cpu,66.4,64.3,62.1,65.1,77.3,65.4,0.648,468,55,87
+P3_84_visoff,Balanced-v3,0.1.85,0.1.84,mtp,off,,74.9,72.4,68.8,73.8,85.6,75.6,0.652,1019,58,95
+E_compact,Compact-v3,0.1.85,0.1.84,mtp,gpu,,68.0,63.7,63.2,64.2,85.2,68.0,0.664,793,57,92
+A1_base,Balanced-v3,0.1.85,0.1.93,mtp,gpu,,65.3,61.5,63.6,60.3,76.3,67.1,0.635,460,57,88
+A2_base,Balanced-v3,0.1.85,0.1.93,mtp,gpu,repeat,65.4,62.7,62.1,59.2,77.8,68.1,0.617,485,55,89
+B_viscpu,Balanced-v3,0.1.85,0.1.93,mtp,cpu,this launcher ignores vision cpu,65.9,62.3,64.0,60.6,78.3,66.8,0.635,485,57,89
+C_visoff,Balanced-v3,0.1.85,0.1.93,mtp,off,,74.0,69.1,70.1,69.2,87.6,77.1,0.628,1035,57,94
+F_new,Balanced-v3,0.1.93,0.1.93,mtp,cpu,,77.1,72.5,73.6,70.2,98.2,76.5,0.681,1026,56,95
+G_new_kv0,Balanced-v3,0.1.93,0.1.93,mtp,cpu,STRATA_KV_AUTO_RESIDENT=0,76.6,74.7,70.9,69.7,97.4,75.9,0.678,1008,57,95
+I_new_compact,Compact-v3,0.1.93,0.1.93,mtp,cpu,,81.1,75.1,77.4,77.2,100.6,79.9,0.667,1725,58,105
+H_new_dflash,Balanced-v3,0.1.93,0.1.93,dflash2,cpu,chosen,90.1,86.4,81.2,83.0,127.7,85.4,0.689,986,56,93
+R1_dflash_again,Balanced-v3,0.1.93,0.1.93,dflash2,cpu,"chosen, repeat",89.8,86.5,80.9,80.9,126.4,86.9,0.682,986,56,94
+R2_compact_dflash,Compact-v3,0.1.93,0.1.93,dflash2,cpu,,94.7,88.1,81.4,95.1,128.8,91.6,0.68,1696,59,97
+R3_dflash_res400,Balanced-v3,0.1.93,0.1.93,dflash2,cpu,vram-reserve-mib 400,89.1,82.6,77.8,80.3,129.0,91.2,0.666,1126,58,95
+R4_dflash_spec4,Balanced-v3,0.1.93,0.1.93,dflash2,cpu,spec 4,86.6,81.6,81.9,79.0,117.7,82.3,0.705,988,56,94
+R5_dflash_visoff,Balanced-v3,0.1.93,0.1.93,dflash2,off,,89.8,84.7,79.4,85.6,128.3,84.8,0.683,988,57,93

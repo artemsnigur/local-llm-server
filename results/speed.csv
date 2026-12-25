@@ -1,0 +1,24 @@
+model,engine,context,settings,code,russian,ukrainian,average
+mistral-abiray,llama.cpp b13707,64K,"cpu-moe, moe-cache-fit",29.7,32.4,32.7,31.6
+mistral-abiray,strata 0.2.42,64K,drafting auto,46.1,49.7,48.7,48.2
+mistral-abiray,strata 0.2.42,64K,drafting auto,46.3,48.9,49.6,48.3
+mistral-abiray,strata 0.2.42,128K,drafting auto; daily settings,46.7,48.4,45.6,46.9
+mistral-chips-ultra,strata 0.2.42,64K,no drafting,40.9,41.2,41.2,41.1
+mistral-unbound,llama.cpp b13707,64K,"cpu-moe, moe-cache-fit",17.5,19.5,19.4,18.8
+qwen4-heretic,strata 0.2.42,256K,"dflash2, vision cpu",70.0,73.5,72.2,71.9
+qwen4-heretic,strata 0.2.42,256K,"dflash2, vision cpu",77.0,72.9,72.3,74.1
+qwen4-heretic,strata 0.2.42,256K,"dflash2, vision cpu",75.9,76.7,79.2,77.3
+qwen4-heretic,strata 0.2.42,256K,"dflash2, vision cpu",77.1,74.3,75.0,75.5
+qwen4-heretic,strata 0.2.42,256K,"dflash2, vision cpu, dense arena + rope table skip",78.2,68.8,73.0,73.3
+qwen4-heretic,strata 0.2.42,256K,"dflash2, vision cpu, dense arena + rope table skip",81.6,75.2,74.7,77.2
+qwen4-heretic,strata 0.2.42,256K,"dflash2, vision cpu, dense arena + rope table skip",77.7,68.7,76.5,74.3
+qwen4-heretic,strata 0.2.42,256K,"dflash2, vision cpu; daily settings",70.8,81.1,70.5,74.1
+qwen4-heretic,strata 0.2.42,256K,"dflash2, vision off, dense arena + rope table skip",81.6,74.7,73.7,76.7
+qwen4-heretic,strata 0.2.42,256K,"dflash2, vision off, dense arena + rope table skip",77.7,74.9,71.0,74.5
+qwen4-heretic,strata 0.2.42,256K,"dflash2, vision off, dense arena + rope table skip",86.4,73.4,71.4,77.1
+qwen4-small,strata 0.2.42,256K,"dflash2, vision off",142.0,101.1,97.1,113.4
+qwen4-small,strata 0.2.42,256K,"dflash2, vision off",116.1,99.1,101.1,105.4
+qwen4-small,strata 0.2.42,256K,"dflash2, vision off",123.4,97.1,104.1,108.2
+qwen4-small,strata 0.2.42,256K,"dflash2, vision off, dense arena + rope table skip",124.3,113.7,104.9,114.3
+qwen4-small,strata 0.2.42,256K,"dflash2, vision off, dense arena + rope table skip",132.4,110.2,111.8,118.1
+qwen4-small,strata 0.2.42,256K,"dflash2, vision off, dense arena + rope table skip",136.3,104.9,112.6,117.9

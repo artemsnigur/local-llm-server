@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 352" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#191919" role="img" aria-label="Hidden tests passed out of 71, per model and output limit">
+<rect width="760" height="352" fill="#ffffff"/>
+<text x="20" y="28" font-size="16" font-weight="600">Hidden tests passed, out of 71</text>
+<text x="20" y="50" fill="#666666">Each dot is one attempt at 5 Python tasks. The limit counts thinking and answer together.</text>
+<circle cx="221" cy="70" r="6" fill="#f47230"/><text x="233" y="74.5" fill="#666666">limit 24,000 tokens</text>
+<circle cx="391" cy="70" r="6" fill="#257de0"/><text x="403" y="74.5" fill="#666666">limit 48,000 tokens</text>
+<line x1="215.0" x2="215.0" y1="92" y2="292" stroke="#e4e4e4"/><text x="215.0" y="311" text-anchor="middle" fill="#666666">0</text>
+<line x1="287.5" x2="287.5" y1="92" y2="292" stroke="#e4e4e4"/><text x="287.5" y="311" text-anchor="middle" fill="#666666">10</text>
+<line x1="360.1" x2="360.1" y1="92" y2="292" stroke="#e4e4e4"/><text x="360.1" y="311" text-anchor="middle" fill="#666666">20</text>
+<line x1="432.6" x2="432.6" y1="92" y2="292" stroke="#e4e4e4"/><text x="432.6" y="311" text-anchor="middle" fill="#666666">30</text>
+<line x1="505.1" x2="505.1" y1="92" y2="292" stroke="#e4e4e4"/><text x="505.1" y="311" text-anchor="middle" fill="#666666">40</text>
+<line x1="577.7" x2="577.7" y1="92" y2="292" stroke="#e4e4e4"/><text x="577.7" y="311" text-anchor="middle" fill="#666666">50</text>
+<line x1="650.2" x2="650.2" y1="92" y2="292" stroke="#e4e4e4"/><text x="650.2" y="311" text-anchor="middle" fill="#666666">60</text>
+<line x1="730.0" x2="730.0" y1="92" y2="292" stroke="#e4e4e4"/><text x="730.0" y="311" text-anchor="middle" fill="#666666">71</text>
+<text x="199" y="127.5" text-anchor="end">Mistral 5 Nano, Abiray</text>
+<line x1="592.2" x2="599.4" y1="123.0" y2="123.0" stroke="#f47230" stroke-width="2"/>
+<circle cx="592.2" cy="123.0" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="599.4" cy="123.0" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="595.8" y="111.0" text-anchor="middle">52, 53</text>
+<circle cx="730.0" cy="123.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="730.0" cy="123.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="730.0" y="111.0" text-anchor="middle">71, 71</text>
+<text x="199" y="177.5" text-anchor="end">Mistral 5 Nano, CHiPS-Ultra</text>
+<line x1="497.9" x2="505.1" y1="173.0" y2="173.0" stroke="#f47230" stroke-width="2"/>
+<circle cx="497.9" cy="173.0" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="505.1" cy="173.0" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="501.5" y="161.0" text-anchor="middle">39, 40</text>
+<text x="199" y="227.5" text-anchor="end">Qwen4 35B, Heretic</text>
+<line x1="432.6" x2="512.4" y1="223.0" y2="223.0" stroke="#f47230" stroke-width="2"/>
+<circle cx="432.6" cy="223.0" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<circle cx="512.4" cy="223.0" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="472.5" y="211.0" text-anchor="middle">30, 41</text>
+<line x1="635.7" x2="643.0" y1="223.0" y2="223.0" stroke="#257de0" stroke-width="2"/>
+<circle cx="635.7" cy="223.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="643.0" cy="223.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="639.3" y="211.0" text-anchor="middle">58, 59</text>
+<text x="199" y="277.5" text-anchor="end">Qwen4 35B, small file</text>
+<line x1="374.6" x2="418.1" y1="273.0" y2="273.0" stroke="#257de0" stroke-width="2"/>
+<circle cx="374.6" cy="273.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="418.1" cy="273.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="396.3" y="261.0" text-anchor="middle">22, 28</text>
+<text x="20" y="340" fill="#666666">CHiPS-Ultra was not repeated with the higher limit; the small file was not run with the lower one.</text></svg>
